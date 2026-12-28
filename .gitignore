@@ -1,0 +1,12 @@
+# Local approval documents are not part of the public website.
+/00_*.pdf
+
+# Local credentials and development files.
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+*.log
